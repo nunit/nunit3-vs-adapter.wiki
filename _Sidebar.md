@@ -1,4 +1,10 @@
-* [[Home]]
+[[Home]]
+
+* [[Installation]]
+
+* [[Usage]]
+
+* [[Known Problems]]
 
 * [[Release Notes]]
 
