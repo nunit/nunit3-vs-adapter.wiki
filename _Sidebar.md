@@ -4,6 +4,8 @@
 
 * [[Usage]]
 
+* [[Resources]]
+
 * [[Known Problems]]
 
 * [[Release Notes]]
