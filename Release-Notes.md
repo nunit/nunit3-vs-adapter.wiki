@@ -1,4 +1,4 @@
-###NUnit 3.0 Test Adapter for Visual Studio - Version 3.0 Beta 1 - In Process</h3>
+####NUnit 3.0 Test Adapter for Visual Studio - Version 3.0 CTP 1 - April 6, 2015
 
 ####Features
 
