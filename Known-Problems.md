@@ -2,13 +2,11 @@
 
 1. There is no test status in Visual Studio corresponding to NUnit's Inconclusive result, so tests with this result are reported as Not Run. Click on the individual test to see the result.
 
-2. Grouping by fixture is not yet available.in Visual Studio.
+2. Theories are reported as individual cases, rather as a single unit.
 
-3. Theories are reported as individual cases, rather as a single unit.
+3. Startup performance is substantially improved but is still slower than using NUnit directly.
 
-4. Startup performance is substantially improved but is still slower than using NUnit directly.
-
-5. A NuGet package is not yet available.
+4. A NuGet package is not yet available.
 
 <!---
 5. A VSIX adapter of older version will be used regardless of version of NuGet adapter.
