@@ -1,3 +1,30 @@
+#####NUnit 3.0 Test Adapter for Visual Studio - Version 3.0 CTP 4 - July 20, 2015
+
+#####Features
+
+ * This release continues to use the NUnit 3.0 beta-2 engine but is nevertheless able to run tests that reference NUnit 3.0 beta-3 framework.
+
+ * When a debugger is attached, only a single worker thread is used to run tests.
+
+ * The adapter now compensates for the fact that NUnit does not send results for tests that were skipped due to an attribute on the fixture by generating those results itself.
+
+#####Resolved Issues
+
+ * 16 Adapter does not detect C++/CLI assemblies
+ * 26 Ignored test case does not show up as ignored
+ * 33 Inconsistent display behavior in Test Explorer
+ * 36 Option to set number of worker threads
+
+#####NUnit 3.0 Test Adapter for Visual Studio - Version 3.0 CTP 3 - May 22, 2015
+
+#####Features
+
+This release was issued to correct a problem with locking of assemblies in ctp-2.
+
+#####Resolved Issues
+
+ * 29 Latest test adapter locking dlls
+
 #####NUnit 3.0 Test Adapter for Visual Studio - Version 3.0 CTP 2 - May 16, 2015
 
 #####Features
