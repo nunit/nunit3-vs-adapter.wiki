@@ -6,15 +6,11 @@
 
 3. Startup performance is substantially improved but is still slower than using NUnit directly.
 
-4. A NuGet package is not yet available.
+4. A VSIX adapter of older version will be used regardless of version of NuGet adapter.
 
-<!---
-5. A VSIX adapter of older version will be used regardless of version of NuGet adapter.
-
-Workaround: Make sure you have upgraded VSIX adapter to latest version, or uninstalled it if you have the NuGet adapter in a solution. The adapter will output its version number in the Output window under Tests.
+Workaround: Make sure you have upgraded VSIX adapter to latest version, or uninstalled it if you have the NuGet adapter in a solution. The adapter will display its version number in the Output window under Tests.
 
 ###Issues with other tools
 
- * Versions of Resharper earlier than the 8.2 version has an issue with the NuGet adapter, which will prevent NUnit tests from running. Make sure you have updated Reshaper to at version 8.2.
---->
+ * Versions of Resharper earlier than the 8.2 version has an issue with the NuGet adapter, which will prevent NUnit tests from running. Make sure you have updated Reshaper to at least version 8.2.
 
