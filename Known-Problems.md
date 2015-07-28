@@ -8,7 +8,7 @@
 
 4. A VSIX adapter of older version will be used regardless of version of NuGet adapter.
 
-Workaround: Make sure you have upgraded VSIX adapter to latest version, or uninstalled it if you have the NuGet adapter in a solution. The adapter will display its version number in the Output window under Tests.
+   Workaround: Make sure you have upgraded VSIX adapter to latest version, or uninstalled it if you have the NuGet adapter in a solution. The adapter will display its version number in the Output window under Tests.
 
 ###Issues with other tools
 
