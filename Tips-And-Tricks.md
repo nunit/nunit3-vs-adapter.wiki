@@ -1,56 +1,21 @@
 ﻿
-Settings
-========
+###Registry Settings
 
-Changing the default shadow copy setting
--------------
+Certain settings in the registry affect how the adapter runs. All these settings are added by using RegEdit under the key **HKCU\Software\nunit.org\VSAdapter**.
 
-By default the adapter now disables the shadow copy feature.  Our testing indicates this works fine for all the test cases we have had.
-However, if this causes an issue for you it can be changed by adding a registry key:   
+####ShadowCopy
+
+By default NUnit no longer uses shadowcopy. If this causes an issue for you shadowcopy can be enabled by setting the DWORD value UseShadowCopy to 1.   
   
-````
-Use RegEdit  
-Go to Current user  
-Add a key at "Software\nunit.org\VSAdapter" named 
-UseShadowCopy
-````  
+####KeepEngineRunning
 
-A DWORD value of 1 enables, 0 disables.
-If the value is not present the default is 0, disabled.
+By default the NUnit adapter will "Kill" the Visual Studio Test Execution engine after each run. Visual Studio 2013 and later has a new setting under its top menu, **Test | Test Settings | Keep Test Execution Engine Running**. The adapter normally ignores this setting.
 
-Changing the behaviour of KeepEngineRunning
-------
-By default the NUnit adapter will "Kill" the Visual Studio Test Execution engine after each run.  If this is running, we have experienced several cases of builds not being able to override the dlls because of this behaviour. 
-Visual Studio 2013 have got a new setting under its top menu, Test/Test Settings/Keep Test Execution Engine Running".  This setting, which is on by default in VS, will by default then be ignored. 
-In some cases it can be useful to have the engine running, f.ex. during debugging of the adapter itself. You can then set the adapter to follow this setting by setting a corresponding registry key.
-The key is added at current user:  
-  
-````
-Software\nunit.org\VSAdapter  
-and is named  
-UseVsKeepEngineRunning  
-````  
-  
-A DWORD value of 1 makes the adapter follow the setting, a value of 0 makes it ignore it, and the adapter will always shut down the execution engine after a run.
+In some cases it can be useful to have the engine running, e.g. during debugging of the adapter itself. You can then set the adapter to follow the VS setting by setting the DWORD value UseVsKeepEngineRunning to 1.
 
-Note:  This is not fully tested yet, and some instances of VS 2013 doesn't seem to react to this setting.  For these cases the test engine will be shut down.
+####Verbosity
 
-If the value is not present, the default is 0, disabled.
-
-Setting the verbosity level
--------
-Versions below 1.1 will output certain exceptions in a  short format, others will be with full stack trace and exception information. The latetr has led to some confusion on whether the adapter continues to work or not. 
-From version 1.1 it will always report a short format as default.
-You can change it to report a verbose format (as earlier) with stack trace and full information, by setting a registry key:
-The key is added at current user:
-
-````
-Software\nunit.org\VSAdapter
-and is named 
-Verbosity 
-````  
-
-A DWORD value of 0 - which is the default value, means short format, a value of 1 means full verbosity.
+Normally the adapter reports exceptions using a short format, consisting of the message only. You can change it to report a verbose format that includes the stack trace, by setting a the DWORD value Verbosity to 1.
 
 
 
