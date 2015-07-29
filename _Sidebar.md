@@ -8,6 +8,8 @@
 
 * [[Known Problems]]
 
+* [[Tips and Tricks]]
+
 * [[Release Notes]]
 
 * [[License]]
