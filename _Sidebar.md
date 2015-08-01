@@ -13,3 +13,7 @@
 * [[Release Notes]]
 
 * [[License]]
+
+[[Developer Notes]]
+
+* [[Packaging]]
