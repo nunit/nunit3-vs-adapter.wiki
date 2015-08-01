@@ -14,6 +14,6 @@
 
 * [[License]]
 
-[[Developer Notes]]
+Developer Notes
 
 * [[Packaging]]
