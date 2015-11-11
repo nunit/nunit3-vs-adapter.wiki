@@ -1,3 +1,29 @@
+#####NUnit 3.0 Test Adapter for Visual Studio - Version 3.0 CTP 6 - November 10, 2015
+
+#####Features
+
+ * This release continues to use the NUnit RC 2 Engine.
+
+#####Resolved Issues
+
+ * 14 NUnit Adapter throws System.Reflection.TargetInvocationException, even if the solution build is OK
+ * 68 NUnit3TestExecutor.MakeTestFilter does not create valid xml
+ * 70 NUnit3TestExecutor.MakeTestFilter creates element not handled by NUnit.Framework.Internal.TestFilter 
+
+#####NUnit 3.0 Test Adapter for Visual Studio - Version 3.0 CTP 5 - November 9, 2015
+
+#####Features
+
+ * This release uses the NUnit RC 2 Engine.
+
+#####Resolved Issues
+
+ * 27 Async void methods do not show up as not runnable
+ * 43 Remove Wrappers for Engine Classes
+ * 45 Remove workaround for tests not sending events
+ * 53 Replace core engine
+ * 57 Confusing message when an NUnit V2 test is detected
+
 #####NUnit 3.0 Test Adapter for Visual Studio - Version 3.0 CTP 4 - July 20, 2015
 
 #####Features
